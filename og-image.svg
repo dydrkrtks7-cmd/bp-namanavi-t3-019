@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f7f8"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#0d5b68"/>
+  <rect x="72" y="96" width="10" height="438" fill="#0d5b68" rx="5"/>
+  <text x="116" y="180" fill="#0d5b68" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="34" font-weight="700">통영 향토 술상 안내</text>
+  <text x="116" y="298" fill="#15252b" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="68" font-weight="800">통영 다찌 주문·계산 가이드</text>
+  <text x="116" y="392" fill="#15252b" font-family="'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif" font-size="52" font-weight="600" opacity="0.88">기본상·반다찌 가격대와 이용 전 확인할 조건</text>
+</svg>
